@@ -23,6 +23,8 @@ On a container branch:
 - `container/README.md`: notes about the purpose and contents of the container.
 - `container/files/`: extra files copied into the image if needed.
 
+All container branches inherit a small default toolset: `codex`, `vim`, `nvtop`, and `btop`.
+
 ## Quick start
 
 1. Commit the scaffold on `main`.

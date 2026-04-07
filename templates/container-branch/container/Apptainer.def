@@ -6,7 +6,16 @@ From: __APPTAINER_FROM__
 
 %post
     apt-get update
-    apt-get install -y --no-install-recommends bash ca-certificates curl
+    apt-get install -y --no-install-recommends \
+        bash \
+        btop \
+        ca-certificates \
+        curl \
+        nodejs \
+        npm \
+        nvtop \
+        vim
+    npm install -g @openai/codex
     apt-get clean
     rm -rf /var/lib/apt/lists/*
 
