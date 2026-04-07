@@ -6,6 +6,7 @@ This branch packages the local `autoresearch` project into a CUDA-enabled Ubuntu
 
 - Ubuntu 24.04 via `nvidia/cuda:12.8.1-cudnn-devel-ubuntu24.04`
 - Python 3 with `uv`
+- Baseline CLI tools: `codex`, `vim`, `nvtop`, `btop`
 - The vendored `autoresearch` project under `/opt/autoresearch`
 - Locked project dependencies from `uv.lock`
 - Extra ML convenience packages: `ipykernel`, `jupyterlab`, `scikit-learn`, `seaborn`, `tqdm`

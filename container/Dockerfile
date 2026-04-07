@@ -10,16 +10,23 @@ ENV PATH=/opt/autoresearch/.venv/bin:/root/.local/bin:${PATH}
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         bash \
+        btop \
         build-essential \
         ca-certificates \
         curl \
         git \
+        nodejs \
+        npm \
         ninja-build \
+        nvtop \
         pkg-config \
         python3 \
         python3-dev \
         python3-pip \
         python3-venv \
+        vim \
+    && npm install -g @openai/codex \
+    && npm cache clean --force \
     && rm -rf /var/lib/apt/lists/*
 
 RUN curl -LsSf https://astral.sh/uv/install.sh | sh
