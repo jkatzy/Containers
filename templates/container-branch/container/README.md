@@ -9,6 +9,10 @@ This branch stores all files needed to build the `__CONTAINER_NAME__` container.
 - `container/Apptainer.def`: Apptainer build definition.
 - `container/files/`: extra files copied into the container image.
 
+## Baseline tools
+
+Every generated container includes `codex`, `vim`, `nvtop`, and `btop`.
+
 ## Build
 
 From this branch:
